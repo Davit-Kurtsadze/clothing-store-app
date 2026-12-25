@@ -1,0 +1,32 @@
+<div class="container">
+  <div class="categories">
+    <div class="category-item active">
+    </div>
+    <div class="category-item">
+    </div>
+  </div>
+
+  <div class="product-grid">
+    <div class="product-card" 
+         *ngFor="let product of products" 
+         [routerLink]="['/product', product.id]" 
+         style="cursor: pointer;">
+      
+      <div class="image-container">
+        <img [src]="product.image" [alt]="product.name">
+        
+        <button class="wishlist-btn" (click)="$event.stopPropagation();">♡</button>
+        
+        <div class="size-tags" *ngIf="product.showSizes">
+          <span>XS</span><span>S</span><span>M</span><span>L</span><span>XL</span>
+        </div>
+      </div>
+      
+      <div class="product-info">
+        <p class="brand">{{product.brand}} <span>★ {{product.rating}}</span></p>
+        <h4 class="product-title">{{product.name}}</h4>
+        <p class="price">{{product.price | currency:'Rp ':'symbol':'1.0-0'}}</p>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,103 @@
+.details-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 40px auto;
+  gap: 50px;
+  padding: 0 20px;
+}
+
+.image-section {
+  flex: 1.2;
+  background-color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+}
+
+.product-image-wrapper img {
+  max-width: 100%;
+  height: auto;
+  mix-blend-mode: multiply; /* თეთრი ფონის მოსაშორებლად */
+}
+
+.info-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.breadcrumb {
+  font-size: 14px;
+  color: #888;
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ref-number { font-size: 12px; color: #aaa; }
+
+.badge {
+  padding: 4px 10px;
+  font-size: 11px;
+  border: 1px solid #ddd;
+  margin-left: 5px;
+}
+
+.product-title {
+  font-size: 28px;
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.current-price { font-size: 24px; font-weight: bold; }
+.old-price { text-decoration: line-through; color: #aaa; }
+
+.size-options {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.size-options button {
+  width: 45px;
+  height: 45px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.size-options button.active {
+  border: 2px solid #000;
+  font-weight: bold;
+}
+
+.add-to-cart-btn {
+  width: 100%;
+  padding: 18px;
+  background-color: white;
+  border: 1px solid #ddd;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #000;
+  color: #fff;
+}

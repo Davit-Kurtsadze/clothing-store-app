@@ -1,0 +1,49 @@
+<div class="login-container">
+  <div class="login-card">
+    <span class="close-icon">✕</span>
+
+    <div class="tabs">
+      <button type="button" class="active">Login</button>
+      <button type="button">Daftar</button>
+    </div>
+
+    <h3>Login</h3>
+
+    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+      <div class="input-group">
+        <i class="icon-email">✉</i>
+        <input type="email" formControlName="email" placeholder="Enter your email">
+      </div>
+      <small class="error-msg" *ngIf="loginForm.get('email')?.touched && loginForm.get('email')?.invalid">
+        შეიყვანეთ სწორი ელფოსტა
+      </small>
+
+      <div class="input-group">
+        <i class="icon-password">🔒</i>
+        <input type="password" formControlName="password" placeholder="Password">
+      </div>
+      <small class="error-msg" *ngIf="loginForm.get('password')?.touched && loginForm.get('password')?.invalid">
+        პაროლი უნდა იყოს მინიმუმ 6 სიმბოლო
+      </small>
+
+      <div class="form-options">
+        <label>
+          <input type="checkbox" formControlName="rememberMe"> Remember me
+        </label>
+        <a href="#" class="forgot-link">Forgot password?</a>
+      </div>
+
+      <small class="error-msg" *ngIf="errorMessage">{{ errorMessage }}</small>
+
+      <button type="submit" class="login-btn" [disabled]="loginForm.invalid || loading">Login</button>
+    </form>
+
+    <div class="social-login">
+      <p>Or login with</p>
+      <div class="icons">
+        <span class="social-icon">G</span>
+        <span class="social-icon">f</span>
+      </div>
+    </div>
+  </div>
+</div>

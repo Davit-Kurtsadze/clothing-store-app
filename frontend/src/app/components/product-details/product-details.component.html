@@ -1,0 +1,40 @@
+<div class="details-container">
+  <div class="image-section">
+    <div class="product-image-wrapper">
+      <img [src]="product?.image" [alt]="product?.name">
+    </div>
+  </div>
+
+  <div class="info-section">
+    <nav class="breadcrumb">
+      Home <span>→</span> Fashion <span>→</span> Men <span>→</span> Tops
+    </nav>
+
+    <div class="header-row">
+      <span class="ref-number">Ref. 7505/548-V2021</span>
+      <div class="badges">
+        <span class="badge new">New Collection</span>
+        <span class="badge discount">20% Off</span>
+      </div>
+    </div>
+
+    <h1 class="product-title">{{ product?.name }} <span class="wishlist-heart">♡</span></h1>
+    
+    <div class="price-row">
+      <span class="current-price">{{ product?.price | currency:'Rp ':'symbol':'1.0-0' }}</span>
+      <span class="old-price">Rp 100.000</span>
+    </div>
+
+    <div class="size-section">
+      <div class="size-options">
+        <button *ngFor="let size of ['XS', 'S', 'M', 'L', 'XL']" 
+                [class.active]="size === 'M'">
+          {{ size }}
+        </button>
+      </div>
+      <a href="#" class="size-guide">back to home</a>
+    </div>
+
+    <button class="add-to-cart-btn">Add to Cart</button>
+  </div>
+</div>

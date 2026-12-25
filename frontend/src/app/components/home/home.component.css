@@ -1,0 +1,101 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* კატეგორიების სტილი */
+.categories {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.category-item {
+  text-align: center;
+  opacity: 0.5;
+  cursor: pointer;
+}
+
+.category-item.active {
+  opacity: 1;
+  border-bottom: 2px solid black;
+}
+
+.category-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  display: block;
+}
+
+/* პროდუქტების Grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.product-card {
+  transition: 0.3s;
+}
+
+.image-container {
+  background-color: #f9f9f9;
+  position: relative;
+  padding: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+}
+
+.wishlist-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.size-tags {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.size-tags span {
+  border: 1px solid #ddd;
+  padding: 2px 8px;
+  font-size: 10px;
+  border-radius: 4px;
+}
+
+/* ტექსტური ნაწილი */
+.product-info {
+  padding-top: 15px;
+}
+
+.brand {
+  font-size: 12px;
+  color: #888;
+  margin: 0;
+}
+
+.product-title {
+  font-size: 14px;
+  margin: 5px 0;
+  font-weight: 500;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 16px;
+}
